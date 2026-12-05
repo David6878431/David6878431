@@ -16,7 +16,7 @@
 
 | 项目 | 解决的问题 | 使用方式 |
 | :--- | :--- | :--- |
-| **[genomeT2T](https://github.com/David6878431/genomeT2T)** | 整理基因组组装、评估与注释流程，支持 HiFi、ONT、Hi-C 等不同数据分支 | `genomet2t` · Docker · 配套 Skill |
+| **[ genome-assembly-annotation](https://github.com/David6878431/genomeT2T)** | 整理基因组组装、评估与注释流程，支持 HiFi、ONT、Hi-C 等不同数据分支 | `genomet2t` · Docker · 配套 Skill |
 | **[pangene](https://github.com/David6878431/pangene)** | 整合基于组装或短读长的泛基因组分析，包括家族 PAV、候选新序列和图泛基因组等分支 | `pangene-workflows` · Docker · 配套 Skill |
 | **[pangenefamily](https://github.com/David6878431/pangenefamily)** | 整理跨样本的基因家族分析，涵盖 HMM 候选筛选、人工确认、PAV、树、Ka/Ks、SV 与表达关联 | `pangenefamily-workflows` · Docker · 配套 Skill |
 
